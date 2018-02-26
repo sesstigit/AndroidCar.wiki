@@ -6,6 +6,7 @@ https://github.com/platisd/AndroidCar/blob/master/examples/androidCar/androidCar
 To install the sketch onto the Arduino see the [installation instructions](Installation)
 
 # Further Documentation
+* [Communication Reference](Communication Reference)
 * [Hardware](Hardware)
 * [Test Sketches](Testing)
 * [Debugging](Debugging)
