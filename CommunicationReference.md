@@ -1,13 +1,13 @@
 # Communication Between Arduino and App
 
 ## Commands
-The Android App can send a command to control motor acceleration and steering.  The format a single command is:
+The Android App drives the car by sending it motor commands and steering commands.  The command format is:
 `m####`
 `t%%%`
 where:
 * m = motor command
 * "####" = motor speed.  Note: allowed speed can be configured, but is generally in range -500 to 500.
-* t = turn command
+* t = turn command (steering)
 * "%%%" = number of degrees to turn the wheels.  Note: turn sharpness can be configured, but generally in range -50 to 50.
 
 e.g. original code for "manual" driving mode sent the following commands when each button was pressed on the Carduino App:
