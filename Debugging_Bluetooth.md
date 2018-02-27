@@ -40,7 +40,7 @@ _Phone (lgElectr) sends “4:t-20”_
 _Phone receives “5:IR-0,\r\n”_
 _Phone (lgElectr) sends “3:t20”_
 ```
-![Alt text](diagrams/bluetooth_log.png?raw=true "Screenshot of bluetooth log")
+![Alt text](https://github.com/sesstigit/AndroidCar/diagrams/bluetooth_log.png?raw=true "Screenshot of bluetooth log")
 
 Note: the log only shows infrared sensor readings.  If other sensors are connected to the car, you will see more bluetooth messages.
 
