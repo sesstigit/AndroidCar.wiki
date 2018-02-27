@@ -1,6 +1,6 @@
 Test sketches are located at [arduino_testing](arduino_testing)
 
-The purpose of the test sketches is for unit and system testing. They aim to validate that each hardware component is working properly.
+The purpose of the test sketches is for unit and system testing. They aim to validate that each hardware component is working properly, and is correctly connected to the Arduino.
 
 There should be a separate test sketch for each type of sensor, e.g. to test the ultrasound sensors mounted to the car shell, use the sketch [here](arduino_testing/sketch_ultrasound).
 
