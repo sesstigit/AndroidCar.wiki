@@ -1,9 +1,9 @@
 # Arduino Sketches Debugging
 
-To debug arduino code, a simple method is to send debug information to the serial port for viewing on a computer (in the Arduino IDE).  This provides visibility about what the code is doing.
+To debug Arduino code, a simple method is to send debug information to the serial port for viewing on a computer (in the Arduino IDE).  This provides visibility about what the code is doing.  The Arduino board must be connected to the computer via USB.
 
 ## Display Sensor Readings
-Values of sensor readings can be printed to the serial monitor so we can debug sensors.  Note: remember to open the Serial Monitor from the Tools menu in Arduino Studio.
+Values of sensor readings can be printed to the serial monitor so we can debug sensors.  Note: remember to open the Serial Monitor from the Tools menu in the Arduino IDE.
 
 E.g. the following code outputs the back infrared sensor reading every 100ms.
 ```C
