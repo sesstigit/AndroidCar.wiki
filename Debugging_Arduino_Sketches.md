@@ -1,6 +1,10 @@
 # Arduino Sketches Debugging
 
-To debug arduino code, a simple method is to send debug information to the serial port for viewing on a computer (in the Arduino IDE).  This provides visibility about what the code is doing.  It also allows us to print out the values of sensor readings so we can debug sensors.
+To debug arduino code, a simple method is to send debug information to the serial port for viewing on a computer (in the Arduino IDE).  This provides visibility about what the code is doing.
+
+## Display Sensor Readings
+Values of sensor readings can be printed to the serial monitor so we can debug sensors.  Note: remember to open the Serial Monitor from the Tools menu in Arduino Studio.
+
 E.g. the following code outputs the back infrared sensor reading every 100ms.
 ```C
 void  setup()
@@ -26,3 +30,7 @@ A more advanced method is to allow serial monitor messages to be turned on or of
 #endif
 ```
 
+## Enter Commands to the Actuators
+The serial monitor can also be used as input so we can manually send commands to the ESC (for motor speed) and servo (for steering).  Only one sketch currently supports this "arduino_testing/sketch_manual_car".
+
+Run the sketch, open the serial monitor, type "t20" into the text box and press enter.  The wheels should turn to the 20 degree position.  Likewise "m100" should make the motor spin forward at speed 100.
