@@ -35,9 +35,11 @@ Steps to get the Bluetooth HCP snoop log from the phone onto a computer are:
 * Install Wireshark from https://www.wireshark.org/download.html for analysing the log file.  Wireshark can be used to analyse most types of computer communication.
 * Start Wireshark, and open the bluetooth log file.
 * Look at interesting packet contents on the right hand side, e.g. from the image below
+```C
 _Phone (lgElectr) sends “4:t-20”_
 _Phone receives “5:IR-0,\r\n”_
 _Phone (lgElectr) sends “3:t20”_
+```
 ![Screenshot of bluetooth log](diagrams/bluetooth_log.png)
 
 Note: the log only shows infrared sensor readings.  If other sensors are connected to the car, you will see more bluetooth messages.
