@@ -1,0 +1,16 @@
+# AndroidCar Library Installation
+
+The final sketch to run on the Arduino board is arduino_testing/sketch_android_car/sketch_android_car.ino.  The sketch includes library AndroidCar.h.  The library is simply made of all the source code in this repository.  To add the library to the Arduino IDE there are several options as described [here](https://www.arduino.cc/en/Guide/Libraries).  My preferred method is to use Windows explorer to copy the whole "AndroidCar" folder to location C:\Users\myusername\Documents\Arduino\libraries.  You can then verify the library is installed by using Arduino IDE menu "Sketch"->"Include Library"->"Manage Libraries" and searching for "AndroidCar".  The library should be found as installed.
+
+# Running the Android Car Sketch
+Now the AndroidCar library is installed, you should be able to run the final sketch.
+* In the Arduino IDE, click menu File->Open and then choose file "arduino_testing/sketch_android_car/sketch_android_car.ino" from the cloned repository.
+* Click menu Sketch->Compile/Verify
+* If compilation was successful, we can try running it on the Arduino board
+  * Connect the Arduino board to the computer via USB
+  * Click menu Tools->Board and ensure the correct board is selected (e.g. Mega2560)
+  * Click Sketch->Upload
+* If upload was successful, then the sketch should be running.
+  * the serial monitor is not useful in this sketch, as all sensor data is transmitted via bluetooth instead.
+  * Test the sketch with the Carduino Android App described [here](https://github.com/sesstigit/Android-Car-duino)
+
