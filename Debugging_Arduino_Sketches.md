@@ -1,0 +1,28 @@
+# Arduino Sketches Debugging
+
+To debug arduino code, a simple method is to send debug information to the serial port for viewing on a computer (in the Arduino IDE).  This provides visibility about what the code is doing.  It also allows us to print out the values of sensor readings so we can debug sensors.
+E.g. the following code outputs the back infrared sensor reading every 100ms.
+```C
+void  setup()
+{
+  Serial.begin(9600);
+  Serial.println("Hello world");
+  delay(2000);// Give reader a chance to see the output.
+}
+void loop() {
+  delay(100); //run the following every 100 ms
+  Serial.print("BACK cm = "); Serial.print(backIR.getDistance()); //print the distance in cm
+}
+```
+
+A more advanced method is to allow serial monitor messages to be turned on or off by changing a single line of code.  This can be done using the C syntax "#define".   Rather than calling Serial.println(s), the code should instead call traceln1(s).
+```C
+#ifdef TRACE1
+#define trace1(s) serial.print(s)
+#define traceln1(s) serial.println(s)
+#else
+#define trace1(s)
+#define traceln1(s)
+#endif
+```
+
