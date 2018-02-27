@@ -2,4 +2,4 @@ One of the most time-consuming and frustrating parts of a project can be investi
 
 1. [Debugging sensors using Arduino Sketches](Debugging_Arduino_Sketches)
 2. [Debugging performance by monitoring Bluetooth Messages](Debugging_Bluetooth)
-3. [Debugging Android App](Debugging_Android_App)
+
