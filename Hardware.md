@@ -61,7 +61,7 @@ The Razor IMU provides magnetometer, gyro, and accelerometer for 9 degrees of fr
 An electronic speed encoder can be attached to one wheel.  It counts the number of revolutions of the wheel which can then be converted into approximate distance travelled.
 
 ## Gyro (not yet supported)
-![L3G4200D Gyroscope Angular Rate Sensor Module Board Three-axis Digital Output I2C/SPI Interface](images/L3G4200D-Gyroscope.jpg)
+<!-- ![L3G4200D Gyroscope Angular Rate Sensor Module Board Three-axis Digital Output I2C/SPI Interface](images/L3G4200D-Gyroscope.jpg) -->
 <a href="https://www.aliexpress.com/item/L3G4200D-Module-Board-Three-axis-Digital-Output-Gyroscope-Angular-Rate-Sensor-Module-I2C-SPI-Interface/32619355370.html"><img src="images/L3G4200D-Gyroscope.jpg" height="300"></a>
 
 The gyro code currently hangs during the gyro update function in arduino_testing/sketch_gyroscope. The code also only aims to read the z-axis and skip both x and y axis.  It is unclear whether there is a software or hardware problem.  However, readings have been successfully obtained from the gyro when using alternative code (taken from another website) into arduino_testing/sketch_gyroscope_alt.  Hence there is a probably a software issue (perhaps due to using a slightly different L3G4200D Board).
@@ -79,3 +79,11 @@ References:
 
 
 # Connection Diagrams
+The maintained version of the system schematic is located at [AndroidCar/tree/master/diagrams/system_schematic.png](https://github.com/sesstigit/AndroidCar/tree/master/diagrams/system_schematic.png).
+
+The original concept diagram (not accurate pin connection diagram) from [platisd/AndroidCar](https://github.com/platisd/AndroidCar) is:
+<a href="https://github.com/sesstigit/AndroidCar/tree/master/diagrams/android_vehicle_concept_diagram.png"><img src="images/android_vehicle_concept_diagram.png" height="400"></a>
+
+A snapshot of the wiring diagram (probably out-of-date) is:
+<a href="https://github.com/sesstigit/AndroidCar/tree/master/diagrams/system_schematic.png"><img src="images/system_schematic.png" height="500"></a>
+
