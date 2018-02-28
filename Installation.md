@@ -1,3 +1,7 @@
+These instructions assume you are familiar with the Arduino IDE.  The official [Arduino Getting started](http://arduino.cc/en/Guide/HomePage) page has lots of great general information.
+
+These instructions also assume the Servo and Wire libraries have been installed in the Arduino IDE. The installation method for these external libraries is described in the [Arduino Libraries guide](https://www.arduino.cc/en/Guide/Libraries).
+
 # AndroidCar Library Installation
 
 The final sketch to run on the Arduino board from this repository is: arduino_testing/sketch_android_car/sketch_android_car.ino.  The sketch includes library "AndroidCar" (#include AndroidCar.h).
