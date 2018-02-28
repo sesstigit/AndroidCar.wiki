@@ -20,3 +20,9 @@ Now the AndroidCar library is installed, you should be able to run the final ske
   * the serial monitor is not useful in this sketch, as all sensor data is transmitted via bluetooth instead.
   * Test the sketch with the Carduino Android App described [here](https://github.com/sesstigit/Android-Car-duino)
 
+# Library API
+
+The AndroidCar library provides a simple application programming interface (API) to the car's sensors and actuators.  Hence an Android App such as Carduino does not need to know anything about the intricacies of particular sensors (e.g. ultrasound) but instead can just call a simple function to get the reading.
+
+The full API is documented in the previous project [here](https://github.com/platisd/AndroidCar/wiki/API-documentation).
+Changes have been made to this library since the documentation was written.  Hence, the best reference is the source code.
