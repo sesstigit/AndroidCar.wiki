@@ -1,13 +1,18 @@
 # Supported Hardware
 This code supports the following hardware:
 ## Arduino Board
+
 <!-- ![Arduino Mega 2560](images/arduino_mega.jpg) -->
-<a href="url"><img src="images/arduino_mega.jpg" align="left" height="200" width="200" ></a>
+
+<a href="url"><img src="images/arduino_mega.jpg" height="300" ></a>
 
 The current board is an Arduino MEGA-2560 Rev3.  Other boards should also work, provided they have enough I/O pins for all the sensors and actuators.
 
 ## Bluetooth
-![JY-MCU-bluetooth](images/JY-MCU-bluetooth.jpg)
+
+<!-- ![JY-MCU-bluetooth](images/JY-MCU-bluetooth.jpg) -->
+
+<a href="http://www.dx.com/p/jy-mcu-arduino-bluetooth-wireless-serial-port-module-104299"><img src="images/JY-MCU-bluetooth.jpg" align="left" height="300"></a>
 
 JY-MCU Bluetooth Serial Port Module provided a bluetooth interface to the Arduino.
 
