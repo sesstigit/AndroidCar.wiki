@@ -1,6 +1,8 @@
 # AndroidCar Library Installation
 
-The final sketch to run on the Arduino board is arduino_testing/sketch_android_car/sketch_android_car.ino.  The sketch includes library AndroidCar.h.  The library is simply made of all the source code in this repository.  To add the library to the Arduino IDE there are several options as described [here](https://www.arduino.cc/en/Guide/Libraries).  My preferred method is to use Windows explorer to copy the whole "AndroidCar" folder to location C:\Users\myusername\Documents\Arduino\libraries.  You can then verify the library is installed by using Arduino IDE menu "Sketch"->"Include Library"->"Manage Libraries" and searching for "AndroidCar".  The library should be found as installed.
+The final sketch to run on the Arduino board from this repository is: arduino_testing/sketch_android_car/sketch_android_car.ino.  The sketch includes library "AndroidCar" (#include AndroidCar.h).
+
+The AndroidCar library is all the source code in this repository.  To add the library to the Arduino IDE there are several options as described [here](https://www.arduino.cc/en/Guide/Libraries).  My preferred method is to use Windows explorer to copy the whole "AndroidCar" folder to location C:\Users\myusername\Documents\Arduino\libraries.  You can then verify the library is installed by using Arduino IDE menu "Sketch"->"Include Library"->"Manage Libraries" and searching for "AndroidCar".  The library should be found and reported as "installed".
 
 # Running the Android Car Sketch
 Now the AndroidCar library is installed, you should be able to run the final sketch.

@@ -5,19 +5,27 @@ The Android App drives the car by sending it motor commands and steering command
 ``` C
 m####
 t%%%
+mm####
+tm%%%%
 ```
 where:
 * m = motor command
 * "####" = motor speed.  Note: allowed speed can be configured, but is generally in range -500 to 500.
 * t = turn command (steering)
 * "%%%" = number of degrees to turn the wheels.  Note: turn sharpness can be configured, but generally in range -50 to 50.
+* mm = motor modify speed command.  While "m" simple sets the motor speed, "mm" modifies the existing speed by an integer amount.
+* tm = turn modify angle command.  While "t" simple sets the turn angle of the wheels, "tm" modifies the existing angle by an integer number of degrees.
 
-e.g. original code for "manual" driving mode sent the following commands when each button was pressed on the Carduino App:
+E.g. original code for "manual" driving mode sent the following commands when each button was pressed on the Carduino App:
 * Front Button = m80t0  (motor_speed=+80, turn_degrees=0)
 * Back Button = m-250t0 (motor_speed=-250 for reverse, turn_degrees=0)
 * Left Button = t-20 (turn_degrees=-20)
 * Right Button = t20 (turn_degrees=+20)
 * Stop Button = m0t0 (motor_speed=0, turn_degrees=0)
+
+Additional commands now:
+* Front++ Button = mm10 (add 10 to current motor speed)
+* Left++ Button = tm-5 (add -5 to current turn_degrees)
 
 ## Sensor Data
 Data from the car's sensors is sent in the following format:
